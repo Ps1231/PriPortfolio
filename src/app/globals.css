@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#18181B] text-slate-200 antialiased;
+  }
+
+  ::selection {
+    @apply bg-neon-teal/30 text-white;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply font-sans text-4xl font-bold tracking-tight text-white sm:text-4xl;
+  }
+
+  .section-subtitle {
+    @apply mt-2 max-w-2xl text-sm text-slate-400 sm:text-base;
+  }
+
+  .glass-card {
+    @apply rounded-xl border border-slate-700/50 bg-midnight/60 backdrop-blur-sm transition-all duration-300;
+  }
+
+  .glass-card:hover {
+    @apply border-neon-teal/30 shadow-lg shadow-neon-teal/5;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-neon-teal/20 bg-neon-teal/5 px-3 py-1 text-xs font-medium text-neon-teal;
+  }
+
+  .tag {
+    @apply rounded-md bg-slate-800/80 px-2.5 py-1 font-mono text-xs text-slate-300;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-neon-teal to-neon-cyan px-5 py-2.5 text-sm font-semibold text-midnight-dark transition-all duration-300 hover:shadow-lg hover:shadow-neon-teal/25;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 rounded-lg border border-slate-600 bg-slate-800/50 px-5 py-2.5 text-sm font-medium text-slate-200 transition-all duration-300 hover:border-neon-teal/40 hover:bg-slate-800;
+  }
+
+  .nav-link {
+    @apply text-sm text-slate-400 transition-colors duration-200 hover:text-neon-teal;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-neon-teal via-neon-cyan to-neon-emerald bg-clip-text text-transparent;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080c16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2dd4bf40;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2dd4bf80;
+}
+
